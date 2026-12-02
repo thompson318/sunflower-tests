@@ -1,4 +1,5 @@
 # Sunflower Tests - A Small Repository for Exploring Test Methods
+A minimal python library to explore different testing approaches. Used as part of our workshop on [Testing and Continuos Integration](https://thompson318.github.io/talks/testing-and-continuous-integration/index.html)
 
 ## Installation
 
@@ -39,8 +40,13 @@ pytest
 And a github actions [workflow](.github/workflows/pytest.yml) to enable running tests using GitHubs CI test machines. 
 
 For the remainder of the session we will create new tests and use test driven development to add new features using those tests. 
-Start by creating your own fork of the repository using GitHub's web interface. You will then add tests and code to your own fork 
-before creating a pull request and observing test behavior. 
+
+
+### Setup.
+Start by creating your own fork of the repository using GitHub's web interface.
+Clone the fork to your machine, and start coding with your editor / IDE of choice.
+You can create tests and code, test locally, then push to Github, where the tests should run using GitHub's CI machines.
+When ready you can create a pull request back to this repository for review and discussion.
 
 ### Excercise 1. Build an end to end test.
 
@@ -48,6 +54,7 @@ before creating a pull request and observing test behavior.
 
 ### Excercise 3. Extend the test to higher (arbitrary) values of rank and use the test as you reimplement the fibonacci function to work on any rank value.
 
+### Extensions. Think about other things that may go wrong. What do we expect the function to do if we pass a non integer or negative value. How do we test to make sure that happens?
 
 ## Further Reading and tests in other languages.
 
