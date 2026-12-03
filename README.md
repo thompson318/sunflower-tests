@@ -20,7 +20,7 @@ git clone https://github.com/<yourfork>/sunflower-tests.git   # clone the reposi
 cd sunflower-tests                                            # enter the directory
 uv venv                                                       # create a virtual environment               
 source .venv/bin/activate                                     # and activate it
-uv pip install -r requirements.txt                            # use uv to install necessary libraries
+uv pip install -e .                                           # use uv to install the package in editable mode
 python sunflower_maker.py                                     # run the code.
 ```
 

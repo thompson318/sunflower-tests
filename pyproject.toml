@@ -8,3 +8,13 @@ dependencies = [
     "pytest>=9.0.1",
     "tqdm>=4.70.1",
 ]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sunflower"]
+
+[tool.setuptools.package-data]
+sunflower = ["data/*"]
